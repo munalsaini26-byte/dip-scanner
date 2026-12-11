@@ -1,145 +1,5 @@
 [
   {
-    "date": "2026-08-05",
-    "picks": [
-      {
-        "ticker": "HACK",
-        "name": "ETFMG Prime Cybersecurity ETF",
-        "category": "Global ETF",
-        "price": 114.07,
-        "target": 131.1805,
-        "stop": 106.0851,
-        "tier": "Strong Buy",
-        "score": 98.1,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "XLK",
-        "name": "Technology Select SPDR",
-        "category": "Global ETF",
-        "price": 186.9,
-        "target": 214.935,
-        "stop": 173.817,
-        "tier": "Strong Buy",
-        "score": 98.0,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "ASTERDM.NS",
-        "name": "ASTERDM.NS",
-        "category": "Indian Stock",
-        "price": 846.9,
-        "target": 973.935,
-        "stop": 779.148,
-        "tier": "Strong Buy",
-        "score": 93.7,
-        "pool": "indian",
-        "expiry": "2026-10-04",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "DIA",
-        "name": "SPDR Dow Jones",
-        "category": "Global ETF",
-        "price": 540.43,
-        "target": 621.4945,
-        "stop": 502.5999,
-        "tier": "Strong Buy",
-        "score": 93.3,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "NIACL.NS",
-        "name": "NIACL.NS",
-        "category": "Indian Stock",
-        "price": 181.28,
-        "target": 210.3773,
-        "stop": 166.7776,
-        "tier": "Strong Buy",
-        "score": 92.2,
-        "pool": "indian",
-        "expiry": "2026-10-04",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "SPY",
-        "name": "SPDR S&P 500 ETF",
-        "category": "Global ETF",
-        "price": 771.33,
-        "target": 887.0295,
-        "stop": 717.3369,
-        "tier": "Strong Buy",
-        "score": 91.7,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "XLI",
-        "name": "Industrials Select SPDR",
-        "category": "Global ETF",
-        "price": 186.4,
-        "target": 214.36,
-        "stop": 173.352,
-        "tier": "Strong Buy",
-        "score": 90.6,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "XLF",
-        "name": "Financial Select SPDR",
-        "category": "Global ETF",
-        "price": 57.88,
-        "target": 66.562,
-        "stop": 53.8284,
-        "tier": "Strong Buy",
-        "score": 85.1,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "ROBO",
-        "name": "ROBO Global Robotics ETF",
-        "category": "Global ETF",
-        "price": 84.34,
-        "target": 96.991,
-        "stop": 78.4362,
-        "tier": "Strong Buy",
-        "score": 84.4,
-        "pool": "global",
-        "expiry": "2027-02-01",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      }
-    ]
-  },
-  {
     "date": "2026-08-06",
     "picks": [
       {
@@ -8400,7 +8260,7 @@
         "expiry": "2027-02-01",
         "mode": "dip",
         "hit": "target",
-        "alert_days": 1
+        "alert_days": 2
       },
       {
         "ticker": "SHYAMMETL.NS",
@@ -8715,7 +8575,7 @@
         "expiry": "2027-03-08",
         "mode": "dip",
         "hit": "target",
-        "alert_days": 1
+        "alert_days": 2
       },
       {
         "ticker": "GLD",
@@ -8859,6 +8719,116 @@
         "pool": "indian",
         "expiry": "2027-02-08",
         "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "picks": [
+      {
+        "ticker": "BANKBARODA.NS",
+        "name": "BANKBARODA.NS",
+        "category": "Indian Stock",
+        "price": 294.8,
+        "target": 339.02,
+        "stop": 271.216,
+        "tier": "Strong Buy",
+        "score": 101.4,
+        "pool": "indian",
+        "expiry": "2027-02-09",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "PETRONET.NS",
+        "name": "PETRONET.NS",
+        "category": "Indian Stock",
+        "price": 345.5,
+        "target": 397.325,
+        "stop": 317.86,
+        "tier": "Strong Buy",
+        "score": 99.7,
+        "pool": "indian",
+        "expiry": "2027-02-09",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "GAIL.NS",
+        "name": "GAIL.NS",
+        "category": "Indian Stock",
+        "price": 201.38,
+        "target": 231.587,
+        "stop": 185.2696,
+        "tier": "Strong Buy",
+        "score": 95.3,
+        "pool": "indian",
+        "expiry": "2027-02-09",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "UAE",
+        "name": "iShares MSCI UAE",
+        "category": "Global ETF",
+        "price": 23.1,
+        "target": 26.565,
+        "stop": 21.483,
+        "tier": "Strong Buy",
+        "score": 73.5,
+        "pool": "global",
+        "expiry": "2027-06-09",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "JETS",
+        "name": "US Global Jets ETF (Airlines)",
+        "category": "Global ETF",
+        "price": 29.23,
+        "target": 33.6145,
+        "stop": 27.1839,
+        "tier": "Watch",
+        "score": 58.4,
+        "pool": "global",
+        "expiry": "2027-06-09",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "SOYB",
+        "name": "Teucrium Soybean",
+        "category": "Metal/Commodity",
+        "price": 26.33,
+        "target": 28.963,
+        "stop": 24.7502,
+        "tier": "Watch",
+        "score": 46.9,
+        "pool": "metal",
+        "expiry": "2027-03-11",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "KWEB",
+        "name": "KraneShares China Internet",
+        "category": "Global ETF",
+        "price": 22.39,
+        "target": 25.7485,
+        "stop": 20.8227,
+        "tier": "Watch",
+        "score": 41.0,
+        "pool": "global",
+        "expiry": "2027-06-09",
+        "mode": "momentum",
         "hit": null,
         "alert_days": 0
       }
