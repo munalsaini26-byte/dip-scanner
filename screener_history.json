@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-08-12",
-    "picks": [
-      {
-        "ticker": "ABB.NS",
-        "name": "ABB.NS",
-        "category": "Indian Stock",
-        "price": 7668.0,
-        "target": 8818.2,
-        "stop": 7054.56,
-        "tier": "Strong Buy",
-        "score": 85.5,
-        "pool": "indian",
-        "expiry": "2026-10-11",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "HONASA.NS",
-        "name": "HONASA.NS",
-        "category": "Indian Stock",
-        "price": 468.9,
-        "target": 539.235,
-        "stop": 431.388,
-        "tier": "Strong Buy",
-        "score": 85.5,
-        "pool": "indian",
-        "expiry": "2026-10-11",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "THELEELA.NS",
-        "name": "THELEELA.NS",
-        "category": "Indian Stock",
-        "price": 507.3,
-        "target": 583.395,
-        "stop": 466.716,
-        "tier": "Strong Buy",
-        "score": 85.5,
-        "pool": "indian",
-        "expiry": "2026-10-11",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "XLE",
-        "name": "Energy Select SPDR",
-        "category": "Global ETF",
-        "price": 60.93,
-        "target": 70.0695,
-        "stop": 56.6649,
-        "tier": "Strong Buy",
-        "score": 78.1,
-        "pool": "global",
-        "expiry": "2027-02-08",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "BNO",
-        "name": "Brent Oil Fund",
-        "category": "Metal/Commodity",
-        "price": 50.96,
-        "target": 60.13,
-        "stop": 47.9024,
-        "tier": "Strong Buy",
-        "score": 60.0,
-        "pool": "metal",
-        "expiry": "2026-11-10",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      }
-    ]
-  },
-  {
     "date": "2026-08-13",
     "picks": [
       {
@@ -8145,7 +8065,7 @@
         "expiry": "2027-02-08",
         "mode": "dip",
         "hit": "stop",
-        "alert_days": 2
+        "alert_days": 3
       },
       {
         "ticker": "ETERNAL.NS",
@@ -8404,8 +8324,8 @@
         "pool": "metal",
         "expiry": "2027-03-16",
         "mode": "dip",
-        "hit": null,
-        "alert_days": 0
+        "hit": "stop",
+        "alert_days": 1
       }
     ]
   },
@@ -8498,6 +8418,161 @@
         "score": 41.2,
         "pool": "global",
         "expiry": "2027-06-15",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "picks": [
+      {
+        "ticker": "BSE.NS",
+        "name": "BSE.NS",
+        "category": "Indian Stock",
+        "price": 4317.1001,
+        "target": 4964.6651,
+        "stop": 3971.7321,
+        "tier": "Strong Buy",
+        "score": 100.0,
+        "pool": "indian",
+        "expiry": "2027-02-16",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "HONASA.NS",
+        "name": "HONASA.NS",
+        "category": "Indian Stock",
+        "price": 572.3,
+        "target": 658.145,
+        "stop": 526.516,
+        "tier": "Strong Buy",
+        "score": 98.2,
+        "pool": "indian",
+        "expiry": "2027-02-16",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "BBOX.NS",
+        "name": "BBOX.NS",
+        "category": "Indian Stock",
+        "price": 1101.55,
+        "target": 1266.7825,
+        "stop": 1013.426,
+        "tier": "Strong Buy",
+        "score": 98.0,
+        "pool": "indian",
+        "expiry": "2027-02-16",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "URBANCO.NS",
+        "name": "URBANCO.NS",
+        "category": "Indian Stock",
+        "price": 206.25,
+        "target": 237.1875,
+        "stop": 189.75,
+        "tier": "Strong Buy",
+        "score": 98.0,
+        "pool": "indian",
+        "expiry": "2027-02-16",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "ROBO",
+        "name": "ROBO Global Robotics ETF",
+        "category": "Global ETF",
+        "price": 70.75,
+        "target": 83.4,
+        "stop": 65.7975,
+        "tier": "Watch",
+        "score": 49.7,
+        "pool": "global",
+        "expiry": "2027-06-16",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "GLD",
+        "name": "SPDR Gold Shares",
+        "category": "Metal/Commodity",
+        "price": 339.19,
+        "target": 373.109,
+        "stop": 318.8386,
+        "tier": "Watch",
+        "score": 49.5,
+        "pool": "metal",
+        "expiry": "2027-03-18",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "IAU",
+        "name": "iShares Gold Trust",
+        "category": "Metal/Commodity",
+        "price": 69.57,
+        "target": 76.527,
+        "stop": 65.3958,
+        "tier": "Watch",
+        "score": 49.5,
+        "pool": "metal",
+        "expiry": "2027-03-18",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "ARKK",
+        "name": "ARK Innovation ETF",
+        "category": "Global ETF",
+        "price": 74.97,
+        "target": 92.78,
+        "stop": 69.7221,
+        "tier": "Watch",
+        "score": 43.4,
+        "pool": "global",
+        "expiry": "2027-06-16",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "AIQ",
+        "name": "Global X AI & Technology ETF",
+        "category": "Global ETF",
+        "price": 58.15,
+        "target": 67.05,
+        "stop": 54.0795,
+        "tier": "Watch",
+        "score": 43.2,
+        "pool": "global",
+        "expiry": "2027-06-16",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "ARKW",
+        "name": "ARK Next Gen Internet ETF",
+        "category": "Global ETF",
+        "price": 142.78,
+        "target": 167.33,
+        "stop": 132.7854,
+        "tier": "Watch",
+        "score": 43.0,
+        "pool": "global",
+        "expiry": "2027-06-16",
         "mode": "momentum",
         "hit": null,
         "alert_days": 0
