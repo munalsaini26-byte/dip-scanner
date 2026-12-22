@@ -1,160 +1,5 @@
 [
   {
-    "date": "2026-08-14",
-    "picks": [
-      {
-        "ticker": "ARKG",
-        "name": "ARK Genomic Revolution ETF",
-        "category": "Global ETF",
-        "price": 44.32,
-        "target": 50.968,
-        "stop": 41.2176,
-        "tier": "Strong Buy",
-        "score": 95.9,
-        "pool": "global",
-        "expiry": "2027-02-10",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "ELGIEQUIP.NS",
-        "name": "ELGIEQUIP.NS",
-        "category": "Indian Stock",
-        "price": 606.0,
-        "target": 696.9,
-        "stop": 557.52,
-        "tier": "Strong Buy",
-        "score": 92.4,
-        "pool": "indian",
-        "expiry": "2026-10-13",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "WELSPUNLIV.NS",
-        "name": "WELSPUNLIV.NS",
-        "category": "Indian Stock",
-        "price": 169.96,
-        "target": 195.454,
-        "stop": 156.3632,
-        "tier": "Strong Buy",
-        "score": 90.0,
-        "pool": "indian",
-        "expiry": "2026-10-13",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "MINDACORP.NS",
-        "name": "MINDACORP.NS",
-        "category": "Indian Stock",
-        "price": 735.6,
-        "target": 845.94,
-        "stop": 676.752,
-        "tier": "Strong Buy",
-        "score": 88.2,
-        "pool": "indian",
-        "expiry": "2026-10-13",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "ROBO",
-        "name": "ROBO Global Robotics ETF",
-        "category": "Global ETF",
-        "price": 85.01,
-        "target": 97.7615,
-        "stop": 79.0593,
-        "tier": "Strong Buy",
-        "score": 83.0,
-        "pool": "global",
-        "expiry": "2027-02-10",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "FINX",
-        "name": "Global X Fintech ETF",
-        "category": "Global ETF",
-        "price": 27.11,
-        "target": 31.1765,
-        "stop": 25.2123,
-        "tier": "Strong Buy",
-        "score": 80.6,
-        "pool": "global",
-        "expiry": "2027-02-10",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "AIQ",
-        "name": "Global X AI & Technology ETF",
-        "category": "Global ETF",
-        "price": 64.62,
-        "target": 74.313,
-        "stop": 60.0966,
-        "tier": "Strong Buy",
-        "score": 79.2,
-        "pool": "global",
-        "expiry": "2027-02-10",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "ARKW",
-        "name": "ARK Next Gen Internet ETF",
-        "category": "Global ETF",
-        "price": 154.06,
-        "target": 177.169,
-        "stop": 143.2758,
-        "tier": "Strong Buy",
-        "score": 78.9,
-        "pool": "global",
-        "expiry": "2027-02-10",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "GLD",
-        "name": "SPDR Gold Shares",
-        "category": "Metal/Commodity",
-        "price": 398.96,
-        "target": 438.856,
-        "stop": 375.0224,
-        "tier": "Watch",
-        "score": 51.3,
-        "pool": "metal",
-        "expiry": "2026-11-12",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "IAU",
-        "name": "iShares Gold Trust",
-        "category": "Metal/Commodity",
-        "price": 81.78,
-        "target": 89.958,
-        "stop": 76.8732,
-        "tier": "Watch",
-        "score": 48.0,
-        "pool": "metal",
-        "expiry": "2026-11-12",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      }
-    ]
-  },
-  {
     "date": "2026-08-17",
     "picks": [
       {
@@ -7940,7 +7785,7 @@
         "expiry": "2027-02-08",
         "mode": "dip",
         "hit": "stop",
-        "alert_days": 4
+        "alert_days": 5
       },
       {
         "ticker": "ETERNAL.NS",
@@ -8184,8 +8029,8 @@
         "pool": "indian",
         "expiry": "2027-02-14",
         "mode": "dip",
-        "hit": null,
-        "alert_days": 0
+        "hit": "stop",
+        "alert_days": 1
       },
       {
         "ticker": "UNG",
@@ -8200,7 +8045,7 @@
         "expiry": "2027-03-16",
         "mode": "dip",
         "hit": "stop",
-        "alert_days": 2
+        "alert_days": 3
       }
     ]
   },
@@ -8603,6 +8448,71 @@
         "score": 42.2,
         "pool": "global",
         "expiry": "2027-06-19",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "picks": [
+      {
+        "ticker": "DIVISLAB.NS",
+        "name": "DIVISLAB.NS",
+        "category": "Indian Stock",
+        "price": 12924.0,
+        "target": 14862.6,
+        "stop": 11890.08,
+        "tier": "Strong Buy",
+        "score": 93.6,
+        "pool": "indian",
+        "expiry": "2027-02-20",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "BOTZ",
+        "name": "Global X Robotics & AI ETF",
+        "category": "Global ETF",
+        "price": 31.62,
+        "target": 36.363,
+        "stop": 29.4066,
+        "tier": "Watch",
+        "score": 56.1,
+        "pool": "global",
+        "expiry": "2027-06-20",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "VTI",
+        "name": "Vanguard Total Market",
+        "category": "Global ETF",
+        "price": 361.91,
+        "target": 416.1965,
+        "stop": 336.5763,
+        "tier": "Watch",
+        "score": 46.9,
+        "pool": "global",
+        "expiry": "2027-06-20",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "VOO",
+        "name": "Vanguard S&P 500",
+        "category": "Global ETF",
+        "price": 672.5,
+        "target": 773.375,
+        "stop": 625.425,
+        "tier": "Watch",
+        "score": 41.4,
+        "pool": "global",
+        "expiry": "2027-06-20",
         "mode": "momentum",
         "hit": null,
         "alert_days": 0
