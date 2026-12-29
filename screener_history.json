@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-08-21",
-    "picks": [
-      {
-        "ticker": "URBANCO.NS",
-        "name": "URBANCO.NS",
-        "category": "Indian Stock",
-        "price": 155.47,
-        "target": 186.73,
-        "stop": 143.0324,
-        "tier": "Strong Buy",
-        "score": 99.0,
-        "pool": "indian",
-        "expiry": "2026-10-20",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "HONASA.NS",
-        "name": "HONASA.NS",
-        "category": "Indian Stock",
-        "price": 490.2,
-        "target": 563.73,
-        "stop": 450.984,
-        "tier": "Strong Buy",
-        "score": 90.0,
-        "pool": "indian",
-        "expiry": "2026-10-20",
-        "mode": "dip",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "EEM",
-        "name": "iShares MSCI Emerging Markets",
-        "category": "Global ETF",
-        "price": 66.62,
-        "target": 76.613,
-        "stop": 61.9566,
-        "tier": "Strong Buy",
-        "score": 73.9,
-        "pool": "global",
-        "expiry": "2027-02-17",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "VWO",
-        "name": "Vanguard Emerging Markets",
-        "category": "Global ETF",
-        "price": 60.02,
-        "target": 69.023,
-        "stop": 55.8186,
-        "tier": "Strong Buy",
-        "score": 73.7,
-        "pool": "global",
-        "expiry": "2027-02-17",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      },
-      {
-        "ticker": "XLK",
-        "name": "Technology Select SPDR",
-        "category": "Global ETF",
-        "price": 183.1,
-        "target": 210.565,
-        "stop": 170.283,
-        "tier": "Strong Buy",
-        "score": 71.3,
-        "pool": "global",
-        "expiry": "2027-02-17",
-        "mode": "momentum",
-        "hit": null,
-        "alert_days": 0
-      }
-    ]
-  },
-  {
     "date": "2026-08-24",
     "picks": [
       {
@@ -8095,7 +8015,7 @@
         "expiry": "2027-02-21",
         "mode": "dip",
         "hit": "stop",
-        "alert_days": 3
+        "alert_days": 4
       }
     ]
   },
@@ -8319,6 +8239,161 @@
         "pool": "global",
         "expiry": "2027-06-26",
         "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "picks": [
+      {
+        "ticker": "PHOENIXLTD.NS",
+        "name": "PHOENIXLTD.NS",
+        "category": "Indian Stock",
+        "price": 2362.8999,
+        "target": 2717.3349,
+        "stop": 2173.8679,
+        "tier": "Strong Buy",
+        "score": 102.8,
+        "pool": "indian",
+        "expiry": "2027-02-27",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "EMAMILTD.NS",
+        "name": "EMAMILTD.NS",
+        "category": "Indian Stock",
+        "price": 432.8,
+        "target": 519.5277,
+        "stop": 398.176,
+        "tier": "Strong Buy",
+        "score": 92.5,
+        "pool": "indian",
+        "expiry": "2027-02-27",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "AETHER.NS",
+        "name": "AETHER.NS",
+        "category": "Indian Stock",
+        "price": 2097.0,
+        "target": 2411.55,
+        "stop": 1929.24,
+        "tier": "Strong Buy",
+        "score": 91.7,
+        "pool": "indian",
+        "expiry": "2027-02-27",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "UAE",
+        "name": "iShares MSCI UAE",
+        "category": "Global ETF",
+        "price": 23.32,
+        "target": 26.818,
+        "stop": 21.6876,
+        "tier": "Strong Buy",
+        "score": 76.0,
+        "pool": "global",
+        "expiry": "2027-06-27",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "category": "Global ETF",
+        "price": 738.58,
+        "target": 849.367,
+        "stop": 686.8794,
+        "tier": "Strong Buy",
+        "score": 66.2,
+        "pool": "global",
+        "expiry": "2027-06-27",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "IVV",
+        "name": "iShares Core S&P 500",
+        "category": "Global ETF",
+        "price": 741.35,
+        "target": 852.5525,
+        "stop": 689.4555,
+        "tier": "Strong Buy",
+        "score": 66.2,
+        "pool": "global",
+        "expiry": "2027-06-27",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "BNO",
+        "name": "Brent Oil Fund",
+        "category": "Metal/Commodity",
+        "price": 59.16,
+        "target": 65.076,
+        "stop": 55.6104,
+        "tier": "Watch",
+        "score": 58.5,
+        "pool": "metal",
+        "expiry": "2027-03-29",
+        "mode": "dip",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "ROBO",
+        "name": "ROBO Global Robotics ETF",
+        "category": "Global ETF",
+        "price": 71.99,
+        "target": 83.4,
+        "stop": 66.9507,
+        "tier": "Watch",
+        "score": 56.2,
+        "pool": "global",
+        "expiry": "2027-06-27",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "EWC",
+        "name": "iShares MSCI Canada",
+        "category": "Global ETF",
+        "price": 58.03,
+        "target": 66.7345,
+        "stop": 53.9679,
+        "tier": "Watch",
+        "score": 54.4,
+        "pool": "global",
+        "expiry": "2027-06-27",
+        "mode": "momentum",
+        "hit": null,
+        "alert_days": 0
+      },
+      {
+        "ticker": "SOYB",
+        "name": "Teucrium Soybean",
+        "category": "Metal/Commodity",
+        "price": 26.39,
+        "target": 29.029,
+        "stop": 24.8066,
+        "tier": "Watch",
+        "score": 50.9,
+        "pool": "metal",
+        "expiry": "2027-03-29",
+        "mode": "dip",
         "hit": null,
         "alert_days": 0
       }
